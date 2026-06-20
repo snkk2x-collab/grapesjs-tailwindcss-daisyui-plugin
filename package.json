@@ -6,7 +6,7 @@
   "author": "Andrea Fassina <fasenderos@gmail.com>",
   "repository": {
     "type": "git",
-    "url": "git@github.com:fasenderos/grapesjs-tailwindcss-daisyui-plugin.git"
+    "url": "git+https://github.com/fasenderos/grapesjs-tailwindcss-daisyui-plugin.git"
   },
   "homepage": "https://github.com/fasenderos/grapesjs-tailwindcss-daisyui-plugin",
   "bugs": {
